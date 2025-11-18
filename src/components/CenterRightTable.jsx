@@ -66,27 +66,21 @@ function CenterRightTable() {
   
 
   return (
-    <div className="flex-grow mt-2 bg-gray-100 overflow-x-auto">
+    <div className="center-table-container">
 
-     
-      <div className="  ">
-        <table className="w-full text-xs md:text-[8px] text-center table-auto border-collapse">
-          <thead className="sticky top-0 text-xs text-black z-20">
-              
-              
-              {/* STRIKE */}
-
+      <div className="h-full">
+        <table className="center-table">
+          <thead className="center-table-sticky-header">
             <tr>
               {headings.map((h, i) => (
                 <th
-                  key={i}                
-                  className={`p-1 text-[10px] border border-black font-extrabold  sticky top-0 z-10 min-w-[50px] ${i === 6 ? ' text-black' : ' text-black'}`}
+                  key={i}
+                  className="center-table-header-cell min-w-[50px]"
                 >
                   {h}
                 </th>
               ))}
             </tr>
-
           </thead>
 
 

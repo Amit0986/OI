@@ -83,10 +83,10 @@ function SidebarTable() {
     const headings = ['Time', 'Spot', 'OI Diff', 'Spot Diff'];
 
     return (
-        <div className="w-full md:w-[305px] flex-shrink-0 border-r border-black px-1 bg-gray-50">
+    <div className="sidebar-container">
 
-            <div className="overflow-x-auto h-full overflow-y-auto h-[300px] md:h-[632px] scroll-smooth">
-                <table className="min-w-full text-[10px] md:text-[8px] text-center table-fixed">
+            <div className="sidebar-scroll">
+                <table className="sidebar-table">
                     <thead className="border border-black text-center text-black text-xs md:text-xs z-10">
                         <tr>
                             {headings.map((h, i) => (

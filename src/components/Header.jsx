@@ -104,25 +104,25 @@ function Header() {
 
   return (
     <>
-      <header style={{backgroundColor:'#8EC5FD'}} className=" text-white shadow-md w-full overflow-x-auto">
-        <div className="flex flex-col md:flex-row justify-start items-center px-1 py-1 md:px-1 md:py-1 min-w-max md:min-w-0">
+      <header style={{backgroundColor:'#8EC5FD'}} className="header-container">
+        <div className="header-flex">
 
           {/* 1. LEFT SECTION (15%) */}
-          <div className="flex gap-1 md:gap-2 flex-wrap justify-center md:justify-start order-2 md:order-1 mb-2 md:mb-0 w-full md:w-3/20 pr-2">
-            <button className="cursor-pointer bg-blue-700 hover:bg-blue-800 px-2 py-1 md:px-2 md:py-2 rounded-md font-semibold shadow text-xs md:text-[8px]" style={{ fontSize: '8px' }}>
+          <div className="header-left-section">
+            <button className="cursor-pointer bg-blue-700 hover:bg-blue-800 px-2 py-1 lg:px-2 lg:py-2 rounded-md font-semibold shadow text-xs lg:text-sm">
               Client Login
             </button>
-            <button className="cursor-pointer bg-blue-700 hover:bg-blue-800 px-2 py-1 md:px-2 md:py-2 rounded-md font-semibold shadow text-xs md:text-[8px]" style={{ fontSize: '8px' }}>
+            <button className="cursor-pointer bg-blue-700 hover:bg-blue-800 px-2 py-1 lg:px-2 lg:py-2 rounded-md font-semibold shadow text-xs lg:text-sm">
               Market Login
             </button>
-            <button className="cursor-pointer px-2 py-1 md:px-3 md:py-1 rounded-md text-black font-semibold shadow flex items-center gap-1 text-xs md:text-[8px]" style={{ background: 'rgb(188 228 237 / 88%)', border: '1px solid', fontSize: '8px' }}>
+            <button className="cursor-pointer px-2 py-1 lg:px-3 lg:py-1 rounded-md text-black font-semibold shadow flex items-center gap-1 text-xs lg:text-sm" style={{ background: 'rgb(188 228 237 / 88%)', border: '1px solid' }}>
               VRSVIPS
             </button>
           </div>
 
           {/* 2. CENTER SECTION (70%) */}
-          <div className="overflow-x-auto text-center border-2 border-black  p-[5px] order-1 md:order-2 w-full md:w-7/10">
-            <table className="w-full text-xs md:text-[10px]  text-black border-collapse" style={{ fontSize: '10px' }}>
+          <div className="header-center-section">
+            <table className="header-center-table">
               <thead>
                 <tr>
                   <th className="font-bold p text-left whitespace-nowrap"></th>
@@ -166,26 +166,25 @@ function Header() {
           </div>
 
           {/* 3. RIGHT SECTION (15%) */}
-          <div className="flex flex-col gap-4 md:flex-row justify-center md:justify-center items-center order-3 w-full md:w-3/20 mt-2 md:mt-0 pl-2">
+          <div className="header-right-section">
 
             {/* Export Button */}
             <button
               // onClick={handleExcelDownload}pm start
-              className="bg-black hover:bg-black px-2 py-1 flex items-center gap-1 text-xs border-2 border-white text-white whitespace-nowrap cursor-pointer"
-              style={{ fontSize: '8px', fontWeight:'700' }}
+              className="bg-black hover:bg-black px-2 py-1 flex items-center gap-1 text-xs lg:text-sm border-2 border-white text-white whitespace-nowrap cursor-pointer"
             >
               <Download size={12} /> Export to Excel
             </button>
 
             {/* Clock Display */}
-            <div className="text-xs text-white flex flex-col items-center md:items-start whitespace-nowrap">
+            <div className="text-xs lg:text-sm text-white flex flex-col items-center lg:items-start whitespace-nowrap">
               <div className="flex items-center">
                 <Clock style={{ marginRight: '4px', color: 'white' }} size={14} />
-                <p className="text-sm flex items-baseline">
+                <p className="text-sm lg:text-base flex items-baseline">
                   {time.toLocaleTimeString()}
                 </p>
               </div>
-              <p className="text-sm flex items-baseline">
+              <p className="text-sm lg:text-base flex items-baseline">
                 <sup style={{ fontSize: '8px', fontWeight: 'bold', marginRight: '2px', lineHeight: '1' }}>LUT</sup> {time.toLocaleTimeString()}
               </p>
             </div>
@@ -195,13 +194,7 @@ function Header() {
 
 
       {/* Secondary data */}
-      <div
-        className="text-xs text-black bg-white py-2 flex flex-wrap justify-center md:justify-start items-center gap-1 md:gap-2 px-2 md:px-2 shadow-lg border-b border-gray-300 overflow-x-auto"
-        style={{
-          fontSize:'9px',
-          fontWeight: '700',
-        }}
-      >
+      <div className="header-secondary">
         {/* Static market details */}
         <p className="whitespace-nowrap">Script: BANKNIFTY</p>
         <p className="whitespace-nowrap">Option Expiry: 28-Dec-2023</p>

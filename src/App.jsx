@@ -1,3 +1,4 @@
+import './App.css';
 import Header from './components/Header';
 import SidebarTable from './components/SidebarTable';
 import MainDataTable from './components/MainDataTable';
@@ -5,15 +6,17 @@ import MainDataTable from './components/MainDataTable';
 // --- Main App Component ---
 export default function App() {
   return (
-    <div className="max-w-1screen bg-gray-100 font-inter">
+    <div className="app-container">
       <Header />
 
-      <main className="flex flex-col md:flex-row overflow-x-auto">
-        <div className="block">
+      <main className="app-main">
+        <div className="app-sidebar-container">
           <SidebarTable />
         </div>
 
-        <MainDataTable />
+        <div className="app-main-content">
+          <MainDataTable />
+        </div>
       </main>
 
     </div>

@@ -47,6 +47,7 @@ function BottomTable() {
   // -----------------------------------------------------------------
   // 2. Background & Text Color Logic
   // -----------------------------------------------------------------
+  
   const getCellStyle = (value, isStrike, isSpecial, isLTP) => {
     if (isStrike) {
       return { bg: 'bg-white', text: 'text-black font-extrabold' };
@@ -79,17 +80,17 @@ function BottomTable() {
   // 3. Render
   // -----------------------------------------------------------------
   return (
-    <table className="min-w-full text-xs md:text-[8px] text-center table-auto border-collapse border border-black">
+    <table className="bottom-table">
         {/* Header */}
-        <thead className="text-[11px] text-black">
+        <thead className="bottom-table-header">
           <tr>
-            <th colSpan={6} className="p-1 text-left bg-gray-100 font-bold">
+            <th colSpan={6} className="bottom-table-header-row">
               CS DELTA: 109,207,623.75
             </th>
-            <th colSpan={5} className="p-1 text-left bg-gray-100 font-bold">
+            <th colSpan={5} className="bottom-table-header-row">
               PE DELTA: 99,796,012.15
             </th>
-            <th colSpan={5} className="p-1 text-left bg-gray-100 font-bold">
+            <th colSpan={5} className="bottom-table-header-row">
               DELTA RATIO: 0.91
             </th>
           </tr>
@@ -97,7 +98,7 @@ function BottomTable() {
             {headings.map((heading, index) => (
               <th
                 key={index}
-                className="p-1 border border-black font-extrabold "
+                className="p-1 border border-black font-extrabold"
               >
                 {heading}
               </th>
@@ -120,10 +121,7 @@ function BottomTable() {
                 return (
                   <td
                     key={colIndex}
-                    className={`
-                      p-1 border border-black whitespace-nowrap
-                      ${style.bg} ${style.text}
-                    `}
+                    className={`bottom-table-body-cell ${style.bg} ${style.text}`}
                   >
                     {isStrike ? value : value.toFixed(2)}
                   </td>

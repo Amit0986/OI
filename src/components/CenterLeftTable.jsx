@@ -22,13 +22,13 @@ function CenterLeftTable() {
   ];
 
   return (
-    <div className="flex-grow mt-2 bg-gray-100 overflow-x-auto">
-      <table className="w-full text-xs md:text-[8px] text-center table-auto border-collapse">
-        <thead className="sticky top-0 text-xs text-black z-20">
+    <div className="center-table-container">
+      <table className="center-table">
+        <thead className="center-table-sticky-header">
           <tr>
-            <th className="p-1 text-[10px] border border-black font-extrabold">Time Frame</th>
-            <th className="p-1 text-[10px] border border-black font-extrabold">OI Change</th>
-            <th className="p-1 text-[10px] border border-black font-extrabold">Spot Change</th>
+            <th className="center-table-header-cell">Time Frame</th>
+            <th className="center-table-header-cell">OI Change</th>
+            <th className="center-table-header-cell">Spot Change</th>
           </tr>
         </thead>
         <tbody>
